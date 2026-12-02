@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Hi! I’m Nicole Hao. I received my post-graduate training in Neuroscience from Harvard University in 2026, M.Eng. in Computer Science and B.A. in Mathematics with honors from Cornell University in 2025. I'm the Founding Engineer of [Janet AI](https://www.janet.ai/). 
+Hi! I’m Nicole Hao, Founding Engineer at [Janet AI](https://www.janet.ai/). I build AI prototypes and write about how they work, from tool-using agents and retrieval systems to efficient inference. I studied computer science and mathematics at Cornell and completed postgraduate training in neuroscience at Harvard.
 
 I also founded [the NeuroAbility Foundation](https://nicolehao34.github.io/neuroability-foundation/) (previously known as InkSight AI), a nonprofit startup that automates multi-sensory note-taking to support students with neurocognitive disabilities and chronic health conditions. It was selected for the [Cornell eLab Student Startup Accelerator](https://www.elabstartup.com/), mentored by [industry executives](/teaching/#mentorship-and-gratitude), and received multiple grants and donations.
 
@@ -14,6 +14,13 @@ I also founded [the NeuroAbility Foundation](https://nicolehao34.github.io/neuro
   <img src="/images/pitch.jpg" alt="Cornell Tech Entrepreneurship Showcase, InkSight: Empowering All Learners with AI" width="50%"><br>
   <em>Presenting InkSight AI at the 2024 Cornell Tech Entrepreneurship Showcase</em>
 </p>
+
+Selected AI projects and writing
+---
+
+* **[Can a coding agent repair its work in 10 seconds?](/portfolio/cerebras-repair-lab/)** · A reproducible experiment on when a test-and-repair step is worth a second model call.
+* **[Softmax across a row of tiles](/portfolio/wafer-scale-softmax/)** · An interactive study of how to split an inference operation across neighboring tiles. It compares two communication schedules and checks both against a stable reference.
+* **[Semantic Retrieval](/Semantic-Retrieval/)** · A guide to embeddings, retrieval evaluation, and hybrid search.
 
 Research
 ---

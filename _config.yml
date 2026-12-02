@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Nicole Hao"
 title_separator          : "-"
 name                     : &name "Nicole Hao"
-description              : &description "Nicole Hao's Personal Website"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Nicole Hao’s AI engineering projects, technical writing, and research"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://nicolehao34.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Nicole Hao"
   pronouns         : # example: "she/her"  
-  bio              : "AI engineer, researcher, and technical founder. Passionate about turning research into everyday tools."
+  bio              : "AI engineer and technical founder. I build AI prototypes and write about agents, retrieval, and efficient inference."
   location         : "SF"
   employer         : # "Red Brick University"
   uri              : # URL
