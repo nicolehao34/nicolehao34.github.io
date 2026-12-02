@@ -1,0 +1,113 @@
+.portfolio-gallery {
+  --cover-paper: #edf2f1;
+  margin-block-start: 1.5rem;
+}
+
+.portfolio-gallery .project-link {
+  display: block;
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+
+.portfolio-gallery .project-link:hover :is(h2, h3),
+.portfolio-gallery .project-link:focus-visible :is(h2, h3) {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.portfolio-gallery .project-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+.project-cover {
+  overflow: hidden;
+  aspect-ratio: 9 / 5;
+  background: var(--cover-paper);
+  border-radius: 3px;
+}
+
+.project-cover canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.portfolio-gallery .project-copy {
+  padding-block-start: 0.85rem;
+}
+
+.portfolio-gallery .project-copy :is(h2, h3) {
+  margin: 0.34rem 0 0.42rem;
+  line-height: 1.2;
+}
+
+.portfolio-gallery .project-description {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.portfolio-gallery :is(.project-meta, .project-tags) {
+  margin: 0;
+  font: 500 0.72rem/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.portfolio-gallery .project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.85rem;
+}
+
+.portfolio-gallery .project-tags span::before {
+  display: inline-block;
+  width: 0.42em;
+  height: 0.42em;
+  margin-inline-end: 0.4em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  content: "";
+  vertical-align: 0.13em;
+}
+
+.portfolio-feature {
+  padding-block-end: 1.6rem;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.portfolio-feature .project-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: center;
+}
+
+.portfolio-feature .project-copy {
+  padding: 0;
+}
+
+.portfolio-feature .project-tags {
+  margin-block-start: 0.8rem;
+}
+
+.portfolio-gallery__heading {
+  margin-block: 1.7rem 1rem;
+}
+
+.projects-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.65rem 1.35rem;
+}
+
+.project-card {
+  padding-block-end: 1.15rem;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+@media (max-width: 670px) {
+  .portfolio-feature .project-link,
+  .projects-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,4 @@
+{% assign cover_slug = include.project.url | split: '/' | last %}
+<div class="project-cover" aria-hidden="true">
+  <canvas width="900" height="500" data-project-cover="{{ cover_slug | escape }}"></canvas>
+</div>

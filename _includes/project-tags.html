@@ -1,0 +1,7 @@
+{% if include.project.tags %}
+  <span class="project-tags">
+    {% for tag in include.project.tags limit: 3 %}
+      <span>{{ tag | escape }}</span>
+    {% endfor %}
+  </span>
+{% endif %}

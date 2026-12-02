@@ -2,6 +2,7 @@
 title: "LeadGen.AI"
 excerpt: "AI-powered B2B lead generation and automated outreach platform<br/><img src='/images/Projects/LeadGenAI.png'>"
 collection: portfolio
+hide_from_projects: true
 date: 2025-05-01
 tags:
   - AI Agents

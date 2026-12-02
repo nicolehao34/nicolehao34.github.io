@@ -2,6 +2,7 @@
 title: "Starshade Station Keeping"
 excerpt: "Orbital dynamics simulation for starshade spacecraft alignment<br/><img src='/images/Projects/starshade-stationkeeping.png'>"
 collection: portfolio
+hide_from_projects: true
 date: 2022-08-01
 tags:
   - Applied Mathematics
