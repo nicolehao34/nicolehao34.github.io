@@ -1,0 +1,99 @@
+.talks-intro {
+  max-width: 39rem;
+  margin: 0.75rem 0 1.4rem;
+  line-height: 1.55;
+}
+
+.talk-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 1.8rem);
+  align-items: center;
+  padding-block-end: 1.55rem;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.talk-feature img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 5;
+  object-fit: cover;
+  object-position: center 45%;
+  border-radius: 3px;
+}
+
+.talks-index :is(h2, h3) {
+  line-height: 1.22;
+}
+
+.talk-feature h2,
+.talk-entry h3 {
+  margin: 0.32rem 0 0.4rem;
+}
+
+.talk-feature p:last-child {
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
+}
+
+.talks-index :is(h2, h3) a {
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+
+.talks-index :is(h2, h3) a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.talks-index :is(.talk-meta, time) {
+  margin: 0;
+  font: 500 0.8rem/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.talk-venue {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.talk-year {
+  margin-block-start: 1.7rem;
+}
+
+.talk-year > h2 {
+  margin: 0;
+  padding-block-end: 0.45rem;
+  border-bottom: 1px solid var(--global-border-color);
+  font-size: 1.3rem;
+}
+
+.talk-entry {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.talk-entry h3 {
+  font-size: 1.08rem;
+}
+
+.talk-material {
+  display: inline-block;
+  margin-block-start: 0.45rem;
+  font-size: 0.86rem;
+  text-underline-offset: 0.16em;
+}
+
+@media (max-width: 670px) {
+  .talk-feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .talk-entry {
+    grid-template-columns: 3.4rem minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+}

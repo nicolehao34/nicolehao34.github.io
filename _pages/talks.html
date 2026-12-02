@@ -5,14 +5,47 @@ permalink: /talks/
 author_profile: true
 ---
 
-<p>I'm passionate about public speaking and making complex ideas accessible. Through presentations at academic conferences, entrepreneuship showcases, and research symposiums, I've developed expertise in communicating technical findings as well as business ideas to audiences ranging from domain experts to general audiences over the past few years.</p>
+<link rel="stylesheet" href="{{ '/assets/css/talks.css' | relative_url }}">
 
-{% if site.talkmap_link == true %}
+<div class="talks-index">
+  <p class="talks-intro">Research talks and presentations on applied machine learning, financial mathematics, and accessible AI.</p>
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+  {% if site.talkmap_link == true %}
+    <p><a href="{{ '/talkmap.html' | relative_url }}">View talks on a map</a></p>
+  {% endif %}
 
-{% endif %}
+  {% assign talks = site.talks | sort: 'date' | reverse %}
+  {% assign featured = talks | where: 'talk_featured', true | first %}
+  {% if featured %}
+    <article class="talk-feature" aria-labelledby="featured-talk-title">
+      <img src="{{ featured.talk_photo | relative_url }}" alt="{{ featured.talk_photo_alt | escape }}">
+      <div>
+        <p class="talk-meta">{{ featured.type | escape }}</p>
+        <h2 id="featured-talk-title"><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h2>
+        <p class="talk-venue">{{ featured.venue | escape }} · {{ featured.date | date: '%B %Y' }}</p>
+        <p>{{ featured.talk_summary | escape }}</p>
+      </div>
+    </article>
+  {% endif %}
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+  {% assign year_groups = talks | group_by_exp: 'talk', "talk.date | date: '%Y'" %}
+  {% for year in year_groups %}
+    <section class="talk-year" aria-labelledby="talk-year-{{ year.name }}">
+      <h2 id="talk-year-{{ year.name }}">{{ year.name }}</h2>
+      {% for talk in year.items %}
+        {% if talk.url == featured.url %}{% continue %}{% endif %}
+        <article class="talk-entry">
+          <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%b %d' | replace: ' 0', ' ' }}</time>
+          <div>
+            <p class="talk-meta">{{ talk.type | escape }}</p>
+            <h3><a href="{{ talk.url | relative_url }}">{{ talk.title | escape }}</a></h3>
+            <p class="talk-venue">{{ talk.venue | escape }}{% if talk.location %} · {{ talk.location | escape }}{% endif %}</p>
+            {% if talk.talk_material %}
+              <a class="talk-material" href="{{ talk.talk_material.path | relative_url }}">{{ talk.talk_material.label | escape }}</a>
+            {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </section>
+  {% endfor %}
+</div>
