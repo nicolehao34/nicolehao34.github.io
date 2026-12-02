@@ -5,32 +5,32 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
 
-{% include base_path %}
+<div class="publications-index">
+  {% if site.author.googlescholar %}
+    <p class="publications-intro">You can also find my articles on <a href="{{ site.author.googlescholar | escape }}">my Google Scholar profile</a>.</p>
+  {% endif %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
+  {% assign publications = site.publications | reverse %}
+  {% if site.publication_category %}
+    {% for category in site.publication_category %}
+      {% assign entries = publications | where: 'category', category[0] %}
+      {% if entries.size > 0 %}
+        <section class="publication-group" aria-labelledby="publications-{{ category[0] | slugify }}">
+          <h2 id="publications-{{ category[0] | slugify }}">{{ category[1].title | escape }}</h2>
+          {% for post in entries %}
+            {% include publication-entry.html publication=post %}
+          {% endfor %}
+        </section>
       {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+  {% else %}
+    {% for post in publications %}
+      {% include publication-entry.html publication=post heading='h2' %}
+    {% endfor %}
+  {% endif %}
+</div>
 
 
 

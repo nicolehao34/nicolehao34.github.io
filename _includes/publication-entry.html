@@ -1,0 +1,32 @@
+{% assign publication = include.publication %}
+{% assign heading = include.heading | default: 'h3' %}
+{% assign publication_url = publication.url | relative_url %}
+{% assign title_url = publication.link | default: publication_url %}
+{% assign venue = publication.venue | downcase %}
+
+<article class="publication-entry">
+  <time class="publication-year" datetime="{{ publication.date | date: '%Y-%m-%d' }}">{{ publication.date | date: '%Y' }}</time>
+  <div>
+    {% if publication.venue %}
+      <p class="publication-venue">
+        {% unless venue contains 'in submission' or venue contains 'work in progress' or venue contains 'preprint' or venue contains 'under review' or venue contains 'arxiv' %}Published in {% endunless %}
+        <cite>{{ publication.venue | escape }}</cite>
+      </p>
+    {% endif %}
+    <{{ heading }}><a href="{{ title_url | escape }}">{{ publication.title | escape }}</a></{{ heading }}>
+    {% if publication.excerpt %}
+      <div class="publication-summary">{{ publication.excerpt | markdownify }}</div>
+    {% endif %}
+    {%- capture publication_links -%}
+      {% if publication.paperurl and publication.paperurl != '' %}<a href="{{ publication.paperurl | escape }}">Download paper</a>{% endif %}
+      {% if publication.slidesurl %}<a href="{{ publication.slidesurl | escape }}">Download slides</a>{% endif %}
+      {% if publication.bibtexurl %}<a href="{{ publication.bibtexurl | escape }}">Download BibTeX</a>{% endif %}
+      {% if publication.link or site.read_more == 'enabled' %}<a href="{{ publication_url }}">Publication details</a>{% endif %}
+    {%- endcapture -%}
+    {% assign publication_links = publication_links | strip %}
+    {% if publication_links != '' %}<div class="publication-links">{{ publication_links }}</div>{% endif %}
+    {% if publication.citation %}
+      <p class="publication-citation"><strong>Recommended citation</strong> {{ publication.citation }}</p>
+    {% endif %}
+  </div>
+</article>
