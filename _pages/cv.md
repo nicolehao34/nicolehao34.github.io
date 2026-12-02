@@ -9,26 +9,37 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Post-grad degree in Neuroscience, Harvard University, 2025 - 2026
-* M.Eng. in Computer Science (AI Concentration), Cornell University, 2024 - 2025
-* B.A. in Mathematics (CS Concentration with Honors), Cornell University, 2021 - 2024
+Founding engineer with experience in AI agents, retrieval systems, and applied machine learning. I build prototypes, evaluate trade-offs, and write about what I learn.
 
 Work Experience
-======
-* May 2025 - Present: **Founding Engineer**, Janet AI, San Fracisco, CA
-* Jul 2025 - Apr 2026: **Software Engineer**, Artian AI, New York, NY
+------
+* May 2025 - Present: **Founding Engineer**, [Janet AI](https://www.janet.ai/), San Francisco, CA
+  * Build AI agent workflows involving orchestration, tool integrations, memory, and failure recovery.
 
-* Jun 2024 - Present: **Founder, Lead AI Engineer**, InkSight, Cornell eLab
-  * Built AI-powered note-taking tool with real-time speech-to-text and multimodal processing
-  * Led 3-person team through Cornell's entrepreneurship accelerator
+* Jul 2025 - Apr 2026: **Software Engineer**, Artian AI, New York, NY
+  * Worked on client integrations for AI software.
+
+* Jun 2024 - Present: **Founder and Lead AI Engineer**, NeuroAbility Foundation (formerly InkSight AI), Cornell eLab
+  * Built an accessible STEM note-taking tool with real-time speech-to-text and multimodal processing.
+  * Led a three-person team through Cornell’s entrepreneurship accelerator.
 
 * Nov 2024 - Jun 2025: **Software Engineer**, Cornell AI Innovation Lab
-  * Developed RAG-based chatbot and analytics dashboard for veterinary and agricultural applications
+  * Developed a retrieval-augmented chatbot and analytics dashboard for veterinary and agricultural applications.
+
+Selected Projects and Writing
+------
+* **[Coding Agent Repair Benchmark](/portfolio/cerebras-repair-lab/)** · Built a Python harness and 20 synthetic repair tasks to compare a single patch attempt with two test-and-repair workflows. Documented the evaluation method and scripted replay.
+* **[Wafer-Scale Softmax](/portfolio/wafer-scale-softmax/)** · Built an interactive reference model comparing two communication schedules across processing tiles. Checked both against a stable softmax implementation.
+* **[Semantic Retrieval](/Semantic-Retrieval/)** · Wrote a developer guide to embeddings, retrieval evaluation, query expansion, and hybrid search.
+
+Education
+------
+* Postgraduate training in Neuroscience, Harvard University, 2025 - 2026
+* M.Eng. in Computer Science (AI Concentration), Cornell University, 2024 - 2025
+* B.A. in Mathematics (CS Concentration, with Honors), Cornell University, 2021 - 2024
 
 Research Experience
-======
+------
 * Nov 2024 - Present: **Independent Researcher, Multimodal Learning**, Cornell University
   * Advisor: Prof. Jennifer Sun
   * Developing multimodal STEM video dataset and AI-assisted annotation tool for vision-language model evaluation
@@ -56,31 +67,31 @@ Research Experience
   * Implemented orbital dynamics simulation and PD control for starshade station-keeping
 
 Skills
-======
-* **Languages:** Python, Java, C/C++, MATLAB, Julia, SQL, Bash, TypeScript/JavaScript, React
-* **ML/AI:** Multimodal learning, LLM/VLM evaluation, model compression, RAG, PyTorch, TensorFlow, Transformers
-* **Systems:** Git, Docker, Linux, CI/CD, AWS, Azure, ROS
-* **Tools:** NumPy, Pandas, OpenCV, MPI, OpenMP, CUDA, Figma, Jira
+------
+* **AI engineering:** Agent orchestration, tool integration, RAG, LLM/VLM evaluation, model compression, multimodal learning
+* **Languages:** Python, TypeScript/JavaScript, SQL, C/C++, Java, MATLAB, Julia, Bash
+* **Frameworks and tools:** PyTorch, TensorFlow, Transformers, NumPy, Pandas, OpenCV, React, Figma, Jira
+* **Infrastructure and parallel computing:** Git, Docker, Linux, CI/CD, AWS, Azure, ROS, CUDA, MPI, OpenMP
 
 Publications
-======
+------
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
 Talks
-======
+------
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
   
 Teaching Experience
-======
+------
 * Jul 2025 - Present: **Python Tutor**, Coding4Youth
 * Aug 2021 - Jan 2025: **Programming & Mathematics Tutor**, GoPeer
 
 Honors & Awards
-======
+------
 * **Cornell Tech Entrepreneurship Showcase** (2025)
 * **Cornell eLab Student Startup Accelerator** (2024)
 * **NSF LEAPS-MPS Grant** (2023)
