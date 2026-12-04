@@ -85,6 +85,24 @@
     }
 
     const drawings = {
+      procurement() {
+        for (const y of [-102, 28]) {
+          block(-229, y, 122, 74, paper);
+          block(-197, y + 15, 58, 44, tint);
+          for (const x of [-184, -168, -152]) {
+            line([[x, y + 7], [x, y + 15]], ink);
+            line([[x, y + 59], [x, y + 67]], ink);
+          }
+          line([[-107, y + 37], [-55, y + 37], [-55, 0], [24, 0]], ink, 3);
+        }
+        node(-55, 0);
+        arrow(24, 0);
+        block(37, -95, 192, 190, paper);
+        for (const y of [-49, 0, 49]) {
+          block(58, y - 10, 20, 20, paper, y === 0 ? accent : tint);
+          line([[99, y], [197, y]], y === 0 ? accent : ink, 3);
+        }
+      },
       repair() {
         line([[-214, 2], [214, 2]], tint, 3);
         for (const [index, x] of [-210, 0, 210].entries()) {
@@ -255,6 +273,7 @@
   }
 
   const covers = {
+    'gpu-inference-economics': ['green', 'procurement'],
     'cerebras-repair-lab': ['teal', 'repair'],
     'wafer-scale-softmax': ['blue', 'tiles'],
     'little-red-rover-beta-testing': ['umber', 'rover'],
