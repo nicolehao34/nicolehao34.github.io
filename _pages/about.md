@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I’m Nicole Hao, a Founding Engineer at [Janet AI](https://www.janet.ai/). I build AI systems and write about making them faster and more reliable, with a focus on agent workflows, retrieval, and efficient inference.
+I’m Nicole Hao, a Member of Technical Staff at [Judgment Labs](https://www.judgmentlabs.ai/). I build AI systems and write about making them faster and more reliable, with a focus on agent workflows, retrieval, and efficient inference.
 
 I also founded the [NeuroAbility Foundation](https://nicolehao34.github.io/neuroability-foundation/) (formerly InkSight AI) to make STEM lectures more accessible. I studied computer science and mathematics at Cornell and completed postgraduate training in neuroscience at Harvard.
 
