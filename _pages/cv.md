@@ -13,8 +13,10 @@ Member of Technical Staff at [Judgment Labs](https://www.judgmentlabs.ai/) with 
 
 Work Experience
 ------
-* <span class="cv-date">May 2025 - Present:</span> **Founding Engineer**, [Janet AI](https://www.janet.ai/), San Francisco, CA
-  * Build AI agent workflows involving orchestration, tool integrations, memory, and failure recovery.
+* <span class="cv-date">Dec 2026 - Present:</span> **Member of Technical Staff**, [Judgment Labs](https://www.judgmentlabs.ai/)
+
+* <span class="cv-date">May 2025 - Dec 2026:</span> **Founding Engineer**, [Janet AI](https://www.janet.ai/), San Francisco, CA
+  * Built AI agent workflows involving orchestration, tool integrations, memory, and failure recovery.
 
 * <span class="cv-date">Jul 2025 - Apr 2026:</span> **Software Engineer**, Artian AI, New York, NY
   * Worked on client integrations for AI software.
