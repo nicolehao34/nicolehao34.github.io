@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Founding engineer with experience in AI agents, retrieval systems, and applied machine learning. I build prototypes, evaluate trade-offs, and write about what I learn.
+Member of Technical Staff at [Judgment Labs](https://www.judgmentlabs.ai/) with experience in AI agents, retrieval systems, and applied machine learning. I build prototypes, evaluate trade-offs, and write about what I learn.
 
 Work Experience
 ------
